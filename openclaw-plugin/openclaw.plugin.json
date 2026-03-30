@@ -1,0 +1,15 @@
+{
+  "id": "mailcleaner-tools",
+  "configSchema": {
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {
+      "baseUrl": {
+        "type": "string",
+        "default": "http://127.0.0.1:8000",
+        "description": "MailCleaner backend base URL"
+      }
+    }
+  }
+}
+
